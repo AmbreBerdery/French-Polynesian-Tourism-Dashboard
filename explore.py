@@ -4,7 +4,7 @@ import pandas as pd
 
 #first, loading the dataset
 
-df = pd.read_csv("data/11201.csv", sep=";", encoding = "utf-8") #separé par des virgules
+df = pd.read_csv("data/11201.csv", sep=";", encoding = "utf-8")
 
 #info about the dataset
 
