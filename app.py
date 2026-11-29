@@ -239,3 +239,4 @@ st.info(
     "A growing market is not necessarily a more profitable one. "
     "The 2026 data covers only part of the year, so it must not be compared "
     "with full years except on the months shown in chart 3."
+)
