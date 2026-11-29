@@ -8,3 +8,4 @@ Data and limits
  5   Durée de séjour moyenne  1848 non-null   str
 
 1848 obervations and 6 variables. The dataset contains information on the number of tourists, cruise passengers, tourist nights, and average length of stay in different regions over several months. 
+To be clear, the Regions here stand for the origin region of the tourists, not the Polynesian regions where they come to stay.
