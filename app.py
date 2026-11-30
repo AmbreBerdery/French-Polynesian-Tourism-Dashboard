@@ -226,9 +226,9 @@ st.markdown(
 )
 
 st.markdown(
-    "**2. Plan campaigns around the low season.** Use the heatmap to find months "
-    "with few overnight stays, and target promotion for those months. "
-    "Before spending, check the seasonal pattern in several years."
+    "**2. Plan campaigns around the low season, because the economy is unbalanced due to tourism in high season.** "
+    "Regions such as Middle East of Africa have few overnight stays, and target promotion for months like mays . "
+    "Seasonal pattern in several years is mainly coming from Europe in july due to holidays."
 )
 
 # One limitation: what the decision-maker should NOT conclude
